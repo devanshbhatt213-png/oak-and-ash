@@ -127,7 +127,7 @@ h1 {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
-  object-position: center 45%;
+  object-position: center 78%;
 }
 
 h2 {
@@ -250,6 +250,7 @@ footer {
 
   .hero img {
     aspect-ratio: 4 / 5;
+    object-position: center 70%;
   }
 }
 
